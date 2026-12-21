@@ -1,0 +1,12 @@
+{
+  "embedding": "sentence-transformers/all-MiniLM-L6-v2",
+  "reranker": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+  "size": 96,
+  "k": 5,
+  "mode": "hybrid",
+  "rerank": true,
+  "min_logit": 1,
+  "min_overlap": 0.6,
+  "ollama": "",
+  "seed": 17
+}
