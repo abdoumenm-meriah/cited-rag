@@ -76,3 +76,7 @@ Record the processor, model revisions, number of refusals and cost assumptions. 
 A passage can contain all the query terms and still answer a different question. The overlap gate can reject good paraphrases and the reranker can favor a related clause. Thresholds are uncalibrated starting values. A question requiring multiple clauses may receive incomplete evidence. The documents include superseded text. Use this for studying retrieval, not as a source of current legal advice.
 
 See [design notes and review questions](docs/review.md). Code is available under the [MIT license](LICENSE).
+
+## Scholarship acknowledgment
+
+My master’s studies in Computer Science at Université Sorbonne Paris Nord are supported by an excellence scholarship from the [EUR Paris Nord Graduate School in Mathematics and Computer Science](https://eur.univ-paris13.fr/) (PNGS-M&CS). The French government supports the programme under [ANR-18-EURE-0024](https://anr.fr/ProjetIA-18-EURE-0024).
